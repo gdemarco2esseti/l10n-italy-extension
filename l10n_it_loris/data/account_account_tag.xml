@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+    <data>
+        <record id="tag_attività_operative" model="account.account.tag">
+            <field name="name">Attività operative</field>
+            <field name="applicability">accounts</field>
+        </record>
+        <record id="tag_attività_finanziarie" model="account.account.tag">
+            <field name="name">Attività finanziarie</field>
+            <field name="applicability">accounts</field>
+        </record>
+        <record id="tag_attività_di_investimento_e_straordinarie" model="account.account.tag">
+            <field name="name">Attività di investimento e straordinarie</field>
+            <field name="applicability">accounts</field>
+        </record>
+        <record id="tag_crediti_verso_soci" model="account.account.tag">
+            <field name="name">Crediti verso soci</field>
+            <field name="applicability">accounts</field>
+        </record>
+        <record id="tag_immobilizzazioni" model="account.account.tag">
+            <field name="name">Immobilizzazioni</field>
+            <field name="applicability">accounts</field>
+        </record>
+        <record id="tag_attivo_circolante" model="account.account.tag">
+            <field name="name">Attivo circolante</field>
+            <field name="applicability">accounts</field>
+        </record>
+        <record id="tag_ratei_e_risconti_-_attivi" model="account.account.tag">
+            <field name="name">Ratei e risconti - Attivi</field>
+            <field name="applicability">accounts</field>
+        </record>
+        <record id="tag_capitale_proprio" model="account.account.tag">
+            <field name="name">Capitale proprio</field>
+            <field name="applicability">accounts</field>
+        </record>
+        <record id="tag_fondi_per_rischi_e_oneri" model="account.account.tag">
+            <field name="name">Fondi per rischi e oneri</field>
+            <field name="applicability">accounts</field>
+        </record>
+        <record id="tag_trattamento_di_fine_rapporto_di_lavoro_subordinato" model="account.account.tag">
+            <field name="name">Trattamento di fine rapporto di lavoro subordinato</field>
+            <field name="applicability">accounts</field>
+        </record>
+        <record id="tag_debiti" model="account.account.tag">
+            <field name="name">Debiti</field>
+            <field name="applicability">accounts</field>
+        </record>
+        <record id="tag_ratei_e_risconti_-_passivi" model="account.account.tag">
+            <field name="name">Ratei e risconti - Passivi</field>
+            <field name="applicability">accounts</field>
+        </record>
+        <record id="tag_rischi" model="account.account.tag">
+            <field name="name">Rischi</field>
+            <field name="applicability">accounts</field>
+        </record>
+        <record id="tag_impegni" model="account.account.tag">
+            <field name="name">Impegni</field>
+            <field name="applicability">accounts</field>
+        </record>
+        <record id="tag_beni_di_terzi" model="account.account.tag">
+            <field name="name">Beni di terzi</field>
+            <field name="applicability">accounts</field>
+        </record>
+        <record id="tag_valore_della_produzione" model="account.account.tag">
+            <field name="name">Valore della produzione</field>
+            <field name="applicability">accounts</field>
+        </record>
+        <record id="tag_costi_della_produzione" model="account.account.tag">
+            <field name="name">Costi della produzione</field>
+            <field name="applicability">accounts</field>
+        </record>
+        <record id="tag_proventi_e_oneri_finanziari" model="account.account.tag">
+            <field name="name">Proventi e oneri finanziari</field>
+            <field name="applicability">accounts</field>
+        </record>
+        <record id="tag_rettifiche_di_valore_di_attività_e_passività_finanziarie" model="account.account.tag">
+            <field name="name">Rettifiche di valore di attività e passività finanziarie</field>
+            <field name="applicability">accounts</field>
+        </record>
+        <record id="tag_proventi_e_oneri_straordinari" model="account.account.tag">
+            <field name="name">Proventi e oneri straordinari</field>
+            <field name="applicability">accounts</field>
+        </record>
+        <record id="tag_provvigioni" model="account.account.tag">
+            <field name="name">Provvigioni</field>
+            <field name="applicability">accounts</field>
+        </record>
+    </data>
+</odoo>

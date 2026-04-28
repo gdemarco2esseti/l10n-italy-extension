@@ -1,0 +1,17 @@
+<odoo>
+    <template id="report_invoice_document" inherit_id="account.report_invoice_document">
+        <xpath expr="//p[@name='note']" position="attributes">
+            <attribute name="t-if"/>
+        </xpath>
+
+        <xpath expr="//p[@name='note']/span" position="attributes">
+            <attribute name="t-if">
+                o.move_type == 'out_invoice' and not is_html_empty(o.fiscal_position_id.note)
+            </attribute>
+        </xpath>
+
+        <xpath expr="//p[@name='note']/span" position="after">
+            <span t-else=""/>
+        </xpath>
+    </template>
+</odoo>

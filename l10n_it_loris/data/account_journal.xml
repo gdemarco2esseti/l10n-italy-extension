@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+    <data noupdate="1">
+        <record id="journal_bnk1" model="account.journal">
+            <field name="name">Banca Intesa SanPaolo</field>
+            <field name="code">BNK1</field>
+            <field name="type">bank</field>
+            <field name="sequence">10</field>
+            <field name="default_account_id" ref="loris_1_1_P_03_G"/>
+        </record>
+        <record id="journal_ccd1" model="account.journal">
+            <field name="name">Intesa carta prepagata</field>
+            <field name="code">CCD1</field>
+            <field name="type">bank</field>
+            <field name="sequence">10</field>
+            <field name="default_account_id" ref="loris_1_1_P_60_G"/>
+        </record>
+        <record id="journal_csh1" model="account.journal">
+            <field name="name">Cassa</field>
+            <field name="code">CSH1</field>
+            <field name="type">cash</field>
+            <field name="sequence">10</field>
+            <field name="default_account_id" ref="loris_1_1_P_47_G"/>
+        </record>
+        <record id="journal_misc" model="account.journal">
+            <field name="name">Operazioni varie</field>
+            <field name="code">MISC</field>
+            <field name="type">general</field>
+            <field name="sequence">9</field>
+        </record>
+        <record id="journal_exch" model="account.journal">
+            <field name="name">Differenza di cambio</field>
+            <field name="code">EXCH</field>
+            <field name="type">general</field>
+            <field name="sequence">10</field>
+        </record>
+        <record id="journal_caba" model="account.journal">
+            <field name="name">Imposte con criterio di cassa</field>
+            <field name="code">CABA</field>
+            <field name="type">general</field>
+            <field name="sequence">10</field>
+        </record>
+        <record id="journal_stj" model="account.journal">
+            <field name="name">Valutazione del magazzino</field>
+            <field name="code">STJ</field>
+            <field name="type">general</field>
+            <field name="sequence">10</field>
+        </record>
+        <record id="journal_bill" model="account.journal">
+            <field name="name">Fatture Acquisto Italia</field>
+            <field name="code">BILL</field>
+            <field name="type">purchase</field>
+            <field name="sequence">6</field>
+            <field name="default_account_id" ref="loris_4_4_E_11_G"/>
+        </record>
+        <record id="journal_fae" model="account.journal">
+            <field name="name">Fatture Acquisto Estere</field>
+            <field name="code">FAE</field>
+            <field name="type">purchase</field>
+            <field name="sequence">10</field>
+            <field name="default_account_id" ref="loris_4_4_E_14_G"/>
+        </record>
+        <record id="journal_inv" model="account.journal">
+            <field name="name">Fatture Vendite Italia</field>
+            <field name="code">INV</field>
+            <field name="type">sale</field>
+            <field name="sequence">5</field>
+            <field name="default_account_id" ref="loris_5_5_E_01_G"/>
+        </record>
+        <record id="journal_fve" model="account.journal">
+            <field name="name">Fatture Vendite Estere</field>
+            <field name="code">FVE</field>
+            <field name="type">sale</field>
+            <field name="sequence">10</field>
+            <field name="default_account_id" ref="loris_5_5_E_18_G"/>
+        </record>
+    </data>
+</odoo>

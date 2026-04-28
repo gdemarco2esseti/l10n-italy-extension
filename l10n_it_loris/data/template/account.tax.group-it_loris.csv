@@ -1,0 +1,17 @@
+id,name,country_id,preceding_subtotal,tax_receivable_account_id,tax_payable_account_id,pos_receipt_label,name@it
+tax_group_iva_2pct,IVA 2%,base.it,"{'en_US': 'Taxable', 'it_IT': 'Imponibile'}",,,,IVA 2%
+tax_group_iva_4pct,IVA 4%,base.it,"{'en_US': 'Taxable', 'it_IT': 'Imponibile'}",,,3,IVA 4%
+tax_group_iva_5pct,IVA 5%,base.it,"{'en_US': 'Taxable', 'it_IT': 'Imponibile'}",,,4,IVA 5%
+tax_group_iva_10pct,IVA 10%,base.it,"{'en_US': 'Taxable', 'it_IT': 'Imponibile'}",,,2,IVA 10%
+tax_group_iva_12pct,IVA 12%,base.it,"{'en_US': 'Taxable', 'it_IT': 'Imponibile'}",,,,IVA 12%
+tax_group_iva_21pct,IVA 21%,base.it,"{'en_US': 'Taxable', 'it_IT': 'Imponibile'}",,,,IVA 21%
+tax_group_iva_20pct,IVA 20%,base.it,"{'en_US': 'Taxable', 'it_IT': 'Imponibile'}",,,,IVA 20%
+tax_group_iva_22pct,IVA 22%,base.it,"{'en_US': 'Taxable', 'it_IT': 'Imponibile'}",,,1,IVA 22%
+tax_group_imponibile_escluso_art_15,Imponibile Escluso Art.15,base.it,"{'en_US': 'Taxable', 'it_IT': 'Imponibile'}",,,,Imponibile Escluso Art.15
+tax_group_fuori_campo_iva,Fuori Campo IVA,base.it,"{'en_US': 'Taxable', 'it_IT': 'Imponibile'}",,,10,Fuori Campo IVA
+tax_group_scissione_dei_pagamenti,Scissione dei Pagamenti,base.it,"{'en_US': 'Split Payments Excluded', 'it_IT': 'Scissione dei Pagamenti Esclusa'}",,,,Scissione dei Pagamenti
+tax_group_fondi_pensione,Fondi Pensione,base.it,{'en_US': 'Fondi Pensione Esclusi'},,,,Fondi Pensione
+tax_group_enasarco,Enasarco,base.it,{'en_US': 'ENASARCO Escluso'},,,,Enasarco
+tax_group_ritenute,Ritenute,base.it,{'en_US': 'Totale Ritenute Escluse'},,,,Ritenute
+tax_group_non_soggette,Non soggette,base.it,"{'en_US': 'Imponibile', 'it_IT': 'Imponibile'}",,,,Non soggette
+tax_group_non_imponibili,Non imponibili,base.it,"{'en_US': 'Imponibile', 'it_IT': 'Imponibile'}",,,,Non imponibili

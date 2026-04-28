@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+    <data>
+        <!-- Custom tax tags not provided by l10n_it -->
+        <record id="tax_tag_ENASARCOA" model="account.account.tag">
+            <field name="name">+ENASARCOA</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag_ENASARCOA_neg" model="account.account.tag">
+            <field name="name">-ENASARCOA</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag_ENASARCOV" model="account.account.tag">
+            <field name="name">+ENASARCOV</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag_ENASARCOV_neg" model="account.account.tag">
+            <field name="name">-ENASARCOV</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag_RITA" model="account.account.tag">
+            <field name="name">+RITA</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag_RITA_neg" model="account.account.tag">
+            <field name="name">-RITA</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag_RITV" model="account.account.tag">
+            <field name="name">+RITV</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag_RITV_neg" model="account.account.tag">
+            <field name="name">-RITV</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+    </data>
+</odoo>

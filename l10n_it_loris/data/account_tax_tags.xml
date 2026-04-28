@@ -1,0 +1,1705 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+    <data>
+        <record id="tax_tag__02" model="account.account.tag">
+            <field name="name">+02</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__03" model="account.account.tag">
+            <field name="name">+03</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__4v" model="account.account.tag">
+            <field name="name">+4v</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__5v" model="account.account.tag">
+            <field name="name">+5v</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__ENASARCOA" model="account.account.tag">
+            <field name="name">+ENASARCOA</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__ENASARCOV" model="account.account.tag">
+            <field name="name">+ENASARCOV</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__RITA" model="account.account.tag">
+            <field name="name">+RITA</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__RITV" model="account.account.tag">
+            <field name="name">+RITV</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__VF70" model="account.account.tag">
+            <field name="name">+VF70</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__v2" model="account.account.tag">
+            <field name="name">+v2</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__ve1" model="account.account.tag">
+            <field name="name">+ve1</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__ve10" model="account.account.tag">
+            <field name="name">+ve10</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__ve11" model="account.account.tag">
+            <field name="name">+ve11</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__ve2" model="account.account.tag">
+            <field name="name">+ve2</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__ve20" model="account.account.tag">
+            <field name="name">+ve20</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__ve21" model="account.account.tag">
+            <field name="name">+ve21</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__ve22" model="account.account.tag">
+            <field name="name">+ve22</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__ve23" model="account.account.tag">
+            <field name="name">+ve23</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__ve25" model="account.account.tag">
+            <field name="name">+ve25</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__ve3" model="account.account.tag">
+            <field name="name">+ve3</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__ve30_ii" model="account.account.tag">
+            <field name="name">+ve30_ii</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__ve30_iii" model="account.account.tag">
+            <field name="name">+ve30_iii</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__ve30_iv" model="account.account.tag">
+            <field name="name">+ve30_iv</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__ve30_v" model="account.account.tag">
+            <field name="name">+ve30_v</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__ve31" model="account.account.tag">
+            <field name="name">+ve31</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__ve32" model="account.account.tag">
+            <field name="name">+ve32</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__ve33" model="account.account.tag">
+            <field name="name">+ve33</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__ve34" model="account.account.tag">
+            <field name="name">+ve34</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__ve35_ii" model="account.account.tag">
+            <field name="name">+ve35_ii</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__ve35_iii" model="account.account.tag">
+            <field name="name">+ve35_iii</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__ve35_iv" model="account.account.tag">
+            <field name="name">+ve35_iv</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__ve35_ix" model="account.account.tag">
+            <field name="name">+ve35_ix</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__ve35_v" model="account.account.tag">
+            <field name="name">+ve35_v</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__ve35_vi" model="account.account.tag">
+            <field name="name">+ve35_vi</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__ve35_vii" model="account.account.tag">
+            <field name="name">+ve35_vii</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__ve35_viii" model="account.account.tag">
+            <field name="name">+ve35_viii</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__ve36" model="account.account.tag">
+            <field name="name">+ve36</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__ve37_i" model="account.account.tag">
+            <field name="name">+ve37_i</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__ve37_ii" model="account.account.tag">
+            <field name="name">+ve37_ii</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__ve38" model="account.account.tag">
+            <field name="name">+ve38</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__ve39" model="account.account.tag">
+            <field name="name">+ve39</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__ve4" model="account.account.tag">
+            <field name="name">+ve4</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__ve40" model="account.account.tag">
+            <field name="name">+ve40</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__ve5" model="account.account.tag">
+            <field name="name">+ve5</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__ve6" model="account.account.tag">
+            <field name="name">+ve6</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__ve7" model="account.account.tag">
+            <field name="name">+ve7</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__ve8" model="account.account.tag">
+            <field name="name">+ve8</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__ve9" model="account.account.tag">
+            <field name="name">+ve9</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vf1" model="account.account.tag">
+            <field name="name">+vf1</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vf10" model="account.account.tag">
+            <field name="name">+vf10</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vf11" model="account.account.tag">
+            <field name="name">+vf11</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vf12" model="account.account.tag">
+            <field name="name">+vf12</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vf13" model="account.account.tag">
+            <field name="name">+vf13</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vf17" model="account.account.tag">
+            <field name="name">+vf17</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vf18_I" model="account.account.tag">
+            <field name="name">+vf18_I</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vf18_II" model="account.account.tag">
+            <field name="name">+vf18_II</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vf19" model="account.account.tag">
+            <field name="name">+vf19</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vf2" model="account.account.tag">
+            <field name="name">+vf2</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vf20" model="account.account.tag">
+            <field name="name">+vf20</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vf21" model="account.account.tag">
+            <field name="name">+vf21</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vf22" model="account.account.tag">
+            <field name="name">+vf22</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vf23" model="account.account.tag">
+            <field name="name">+vf23</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vf24" model="account.account.tag">
+            <field name="name">+vf24</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vf26" model="account.account.tag">
+            <field name="name">+vf26</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vf28_i_base" model="account.account.tag">
+            <field name="name">+vf28_i base</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vf28_i_tax" model="account.account.tag">
+            <field name="name">+vf28_i tax</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vf28_ii_base" model="account.account.tag">
+            <field name="name">+vf28_ii base</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vf28_ii_tax" model="account.account.tag">
+            <field name="name">+vf28_ii tax</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vf28_iii_base" model="account.account.tag">
+            <field name="name">+vf28_iii base</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vf28_iii_tax" model="account.account.tag">
+            <field name="name">+vf28_iii tax</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vf29_i" model="account.account.tag">
+            <field name="name">+vf29_i</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vf29_ii" model="account.account.tag">
+            <field name="name">+vf29_ii</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vf29_iii" model="account.account.tag">
+            <field name="name">+vf29_iii</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vf29_iv" model="account.account.tag">
+            <field name="name">+vf29_iv</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vf3" model="account.account.tag">
+            <field name="name">+vf3</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vf31" model="account.account.tag">
+            <field name="name">+vf31</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vf34_i" model="account.account.tag">
+            <field name="name">+vf34_i</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vf34_ii" model="account.account.tag">
+            <field name="name">+vf34_ii</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vf34_iii" model="account.account.tag">
+            <field name="name">+vf34_iii</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vf34_iv" model="account.account.tag">
+            <field name="name">+vf34_iv</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vf34_ix" model="account.account.tag">
+            <field name="name">+vf34_ix</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vf34_v" model="account.account.tag">
+            <field name="name">+vf34_v</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vf34_vi" model="account.account.tag">
+            <field name="name">+vf34_vi</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vf34_vii" model="account.account.tag">
+            <field name="name">+vf34_vii</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vf34_viii" model="account.account.tag">
+            <field name="name">+vf34_viii</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vf35" model="account.account.tag">
+            <field name="name">+vf35</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vf36" model="account.account.tag">
+            <field name="name">+vf36</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vf38_Base" model="account.account.tag">
+            <field name="name">+vf38 Base</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vf38_Tax" model="account.account.tag">
+            <field name="name">+vf38 Tax</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vf39" model="account.account.tag">
+            <field name="name">+vf39</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vf4" model="account.account.tag">
+            <field name="name">+vf4</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vf40" model="account.account.tag">
+            <field name="name">+vf40</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vf41" model="account.account.tag">
+            <field name="name">+vf41</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vf42" model="account.account.tag">
+            <field name="name">+vf42</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vf43" model="account.account.tag">
+            <field name="name">+vf43</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vf44" model="account.account.tag">
+            <field name="name">+vf44</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vf45" model="account.account.tag">
+            <field name="name">+vf45</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vf46" model="account.account.tag">
+            <field name="name">+vf46</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vf47" model="account.account.tag">
+            <field name="name">+vf47</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vf48" model="account.account.tag">
+            <field name="name">+vf48</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vf49" model="account.account.tag">
+            <field name="name">+vf49</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vf5" model="account.account.tag">
+            <field name="name">+vf5</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vf51" model="account.account.tag">
+            <field name="name">+vf51</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vf53" model="account.account.tag">
+            <field name="name">+vf53</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vf54" model="account.account.tag">
+            <field name="name">+vf54</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vf6" model="account.account.tag">
+            <field name="name">+vf6</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vf62" model="account.account.tag">
+            <field name="name">+vf62</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vf7" model="account.account.tag">
+            <field name="name">+vf7</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vf8" model="account.account.tag">
+            <field name="name">+vf8</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vf9" model="account.account.tag">
+            <field name="name">+vf9</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vh1" model="account.account.tag">
+            <field name="name">+vh1</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vh10" model="account.account.tag">
+            <field name="name">+vh10</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vh11" model="account.account.tag">
+            <field name="name">+vh11</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vh13" model="account.account.tag">
+            <field name="name">+vh13</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vh14" model="account.account.tag">
+            <field name="name">+vh14</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vh15" model="account.account.tag">
+            <field name="name">+vh15</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vh3" model="account.account.tag">
+            <field name="name">+vh3</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vh5" model="account.account.tag">
+            <field name="name">+vh5</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vh6" model="account.account.tag">
+            <field name="name">+vh6</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vh7" model="account.account.tag">
+            <field name="name">+vh7</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vh9" model="account.account.tag">
+            <field name="name">+vh9</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vj1" model="account.account.tag">
+            <field name="name">+vj1</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vj10" model="account.account.tag">
+            <field name="name">+vj10</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vj11" model="account.account.tag">
+            <field name="name">+vj11</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vj12" model="account.account.tag">
+            <field name="name">+vj12</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vj13" model="account.account.tag">
+            <field name="name">+vj13</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vj14" model="account.account.tag">
+            <field name="name">+vj14</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vj15" model="account.account.tag">
+            <field name="name">+vj15</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vj16" model="account.account.tag">
+            <field name="name">+vj16</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vj17" model="account.account.tag">
+            <field name="name">+vj17</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vj18" model="account.account.tag">
+            <field name="name">+vj18</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vj2" model="account.account.tag">
+            <field name="name">+vj2</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vj3" model="account.account.tag">
+            <field name="name">+vj3</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vj4" model="account.account.tag">
+            <field name="name">+vj4</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vj5" model="account.account.tag">
+            <field name="name">+vj5</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vj6" model="account.account.tag">
+            <field name="name">+vj6</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vj7" model="account.account.tag">
+            <field name="name">+vj7</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vj8" model="account.account.tag">
+            <field name="name">+vj8</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vj9" model="account.account.tag">
+            <field name="name">+vj9</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vl10" model="account.account.tag">
+            <field name="name">+vl10</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vl11" model="account.account.tag">
+            <field name="name">+vl11</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vl12" model="account.account.tag">
+            <field name="name">+vl12</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vl20" model="account.account.tag">
+            <field name="name">+vl20</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vl21" model="account.account.tag">
+            <field name="name">+vl21</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vl22" model="account.account.tag">
+            <field name="name">+vl22</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vl23" model="account.account.tag">
+            <field name="name">+vl23</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vl24" model="account.account.tag">
+            <field name="name">+vl24</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vl26" model="account.account.tag">
+            <field name="name">+vl26</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vl27" model="account.account.tag">
+            <field name="name">+vl27</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vl28" model="account.account.tag">
+            <field name="name">+vl28</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vl29" model="account.account.tag">
+            <field name="name">+vl29</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vl30_i" model="account.account.tag">
+            <field name="name">+vl30_i</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vl30_ii" model="account.account.tag">
+            <field name="name">+vl30_ii</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vl30_iii" model="account.account.tag">
+            <field name="name">+vl30_iii</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vl30_iv" model="account.account.tag">
+            <field name="name">+vl30_iv</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vl31" model="account.account.tag">
+            <field name="name">+vl31</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vl34" model="account.account.tag">
+            <field name="name">+vl34</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vl35" model="account.account.tag">
+            <field name="name">+vl35</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vl36" model="account.account.tag">
+            <field name="name">+vl36</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vl37" model="account.account.tag">
+            <field name="name">+vl37</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vl40" model="account.account.tag">
+            <field name="name">+vl40</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vl8" model="account.account.tag">
+            <field name="name">+vl8</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vl9" model="account.account.tag">
+            <field name="name">+vl9</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vp10" model="account.account.tag">
+            <field name="name">+vp10</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vp11" model="account.account.tag">
+            <field name="name">+vp11</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vp12" model="account.account.tag">
+            <field name="name">+vp12</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vp13" model="account.account.tag">
+            <field name="name">+vp13</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vp7" model="account.account.tag">
+            <field name="name">+vp7</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vp8" model="account.account.tag">
+            <field name="name">+vp8</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vp9" model="account.account.tag">
+            <field name="name">+vp9</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__02" model="account.account.tag">
+            <field name="name">-02</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__03" model="account.account.tag">
+            <field name="name">-03</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__4v" model="account.account.tag">
+            <field name="name">-4v</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__5v" model="account.account.tag">
+            <field name="name">-5v</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__ENASARCOA" model="account.account.tag">
+            <field name="name">-ENASARCOA</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__ENASARCOV" model="account.account.tag">
+            <field name="name">-ENASARCOV</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__RITA" model="account.account.tag">
+            <field name="name">-RITA</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__RITV" model="account.account.tag">
+            <field name="name">-RITV</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__VF70" model="account.account.tag">
+            <field name="name">-VF70</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__v2" model="account.account.tag">
+            <field name="name">-v2</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__ve1" model="account.account.tag">
+            <field name="name">-ve1</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__ve10" model="account.account.tag">
+            <field name="name">-ve10</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__ve11" model="account.account.tag">
+            <field name="name">-ve11</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__ve2" model="account.account.tag">
+            <field name="name">-ve2</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__ve20" model="account.account.tag">
+            <field name="name">-ve20</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__ve21" model="account.account.tag">
+            <field name="name">-ve21</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__ve22" model="account.account.tag">
+            <field name="name">-ve22</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__ve23" model="account.account.tag">
+            <field name="name">-ve23</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__ve25" model="account.account.tag">
+            <field name="name">-ve25</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__ve3" model="account.account.tag">
+            <field name="name">-ve3</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__ve30_ii" model="account.account.tag">
+            <field name="name">-ve30_ii</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__ve30_iii" model="account.account.tag">
+            <field name="name">-ve30_iii</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__ve30_iv" model="account.account.tag">
+            <field name="name">-ve30_iv</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__ve30_v" model="account.account.tag">
+            <field name="name">-ve30_v</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__ve31" model="account.account.tag">
+            <field name="name">-ve31</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__ve32" model="account.account.tag">
+            <field name="name">-ve32</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__ve33" model="account.account.tag">
+            <field name="name">-ve33</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__ve34" model="account.account.tag">
+            <field name="name">-ve34</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__ve35_ii" model="account.account.tag">
+            <field name="name">-ve35_ii</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__ve35_iii" model="account.account.tag">
+            <field name="name">-ve35_iii</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__ve35_iv" model="account.account.tag">
+            <field name="name">-ve35_iv</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__ve35_ix" model="account.account.tag">
+            <field name="name">-ve35_ix</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__ve35_v" model="account.account.tag">
+            <field name="name">-ve35_v</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__ve35_vi" model="account.account.tag">
+            <field name="name">-ve35_vi</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__ve35_vii" model="account.account.tag">
+            <field name="name">-ve35_vii</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__ve35_viii" model="account.account.tag">
+            <field name="name">-ve35_viii</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__ve36" model="account.account.tag">
+            <field name="name">-ve36</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__ve37_i" model="account.account.tag">
+            <field name="name">-ve37_i</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__ve37_ii" model="account.account.tag">
+            <field name="name">-ve37_ii</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__ve38" model="account.account.tag">
+            <field name="name">-ve38</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__ve39" model="account.account.tag">
+            <field name="name">-ve39</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__ve4" model="account.account.tag">
+            <field name="name">-ve4</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__ve40" model="account.account.tag">
+            <field name="name">-ve40</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__ve5" model="account.account.tag">
+            <field name="name">-ve5</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__ve6" model="account.account.tag">
+            <field name="name">-ve6</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__ve7" model="account.account.tag">
+            <field name="name">-ve7</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__ve8" model="account.account.tag">
+            <field name="name">-ve8</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__ve9" model="account.account.tag">
+            <field name="name">-ve9</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vf1" model="account.account.tag">
+            <field name="name">-vf1</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vf10" model="account.account.tag">
+            <field name="name">-vf10</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vf11" model="account.account.tag">
+            <field name="name">-vf11</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vf12" model="account.account.tag">
+            <field name="name">-vf12</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vf13" model="account.account.tag">
+            <field name="name">-vf13</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vf17" model="account.account.tag">
+            <field name="name">-vf17</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vf18_I" model="account.account.tag">
+            <field name="name">-vf18_I</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vf18_II" model="account.account.tag">
+            <field name="name">-vf18_II</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vf19" model="account.account.tag">
+            <field name="name">-vf19</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vf2" model="account.account.tag">
+            <field name="name">-vf2</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vf20" model="account.account.tag">
+            <field name="name">-vf20</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vf21" model="account.account.tag">
+            <field name="name">-vf21</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vf22" model="account.account.tag">
+            <field name="name">-vf22</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vf23" model="account.account.tag">
+            <field name="name">-vf23</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vf24" model="account.account.tag">
+            <field name="name">-vf24</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vf26" model="account.account.tag">
+            <field name="name">-vf26</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vf28_i_base" model="account.account.tag">
+            <field name="name">-vf28_i base</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vf28_i_tax" model="account.account.tag">
+            <field name="name">-vf28_i tax</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vf28_ii_base" model="account.account.tag">
+            <field name="name">-vf28_ii base</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vf28_ii_tax" model="account.account.tag">
+            <field name="name">-vf28_ii tax</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vf28_iii_base" model="account.account.tag">
+            <field name="name">-vf28_iii base</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vf28_iii_tax" model="account.account.tag">
+            <field name="name">-vf28_iii tax</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vf29_i" model="account.account.tag">
+            <field name="name">-vf29_i</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vf29_ii" model="account.account.tag">
+            <field name="name">-vf29_ii</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vf29_iii" model="account.account.tag">
+            <field name="name">-vf29_iii</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vf29_iv" model="account.account.tag">
+            <field name="name">-vf29_iv</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vf3" model="account.account.tag">
+            <field name="name">-vf3</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vf31" model="account.account.tag">
+            <field name="name">-vf31</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vf34_i" model="account.account.tag">
+            <field name="name">-vf34_i</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vf34_ii" model="account.account.tag">
+            <field name="name">-vf34_ii</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vf34_iii" model="account.account.tag">
+            <field name="name">-vf34_iii</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vf34_iv" model="account.account.tag">
+            <field name="name">-vf34_iv</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vf34_ix" model="account.account.tag">
+            <field name="name">-vf34_ix</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vf34_v" model="account.account.tag">
+            <field name="name">-vf34_v</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vf34_vi" model="account.account.tag">
+            <field name="name">-vf34_vi</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vf34_vii" model="account.account.tag">
+            <field name="name">-vf34_vii</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vf34_viii" model="account.account.tag">
+            <field name="name">-vf34_viii</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vf35" model="account.account.tag">
+            <field name="name">-vf35</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vf36" model="account.account.tag">
+            <field name="name">-vf36</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vf38_Base" model="account.account.tag">
+            <field name="name">-vf38 Base</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vf38_Tax" model="account.account.tag">
+            <field name="name">-vf38 Tax</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vf39" model="account.account.tag">
+            <field name="name">-vf39</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vf4" model="account.account.tag">
+            <field name="name">-vf4</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vf40" model="account.account.tag">
+            <field name="name">-vf40</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vf41" model="account.account.tag">
+            <field name="name">-vf41</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vf42" model="account.account.tag">
+            <field name="name">-vf42</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vf43" model="account.account.tag">
+            <field name="name">-vf43</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vf44" model="account.account.tag">
+            <field name="name">-vf44</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vf45" model="account.account.tag">
+            <field name="name">-vf45</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vf46" model="account.account.tag">
+            <field name="name">-vf46</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vf47" model="account.account.tag">
+            <field name="name">-vf47</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vf48" model="account.account.tag">
+            <field name="name">-vf48</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vf49" model="account.account.tag">
+            <field name="name">-vf49</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vf5" model="account.account.tag">
+            <field name="name">-vf5</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vf51" model="account.account.tag">
+            <field name="name">-vf51</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vf53" model="account.account.tag">
+            <field name="name">-vf53</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vf54" model="account.account.tag">
+            <field name="name">-vf54</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vf6" model="account.account.tag">
+            <field name="name">-vf6</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vf62" model="account.account.tag">
+            <field name="name">-vf62</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vf7" model="account.account.tag">
+            <field name="name">-vf7</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vf8" model="account.account.tag">
+            <field name="name">-vf8</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vf9" model="account.account.tag">
+            <field name="name">-vf9</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vh1" model="account.account.tag">
+            <field name="name">-vh1</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vh10" model="account.account.tag">
+            <field name="name">-vh10</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vh11" model="account.account.tag">
+            <field name="name">-vh11</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vh13" model="account.account.tag">
+            <field name="name">-vh13</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vh14" model="account.account.tag">
+            <field name="name">-vh14</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vh15" model="account.account.tag">
+            <field name="name">-vh15</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vh3" model="account.account.tag">
+            <field name="name">-vh3</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vh5" model="account.account.tag">
+            <field name="name">-vh5</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vh6" model="account.account.tag">
+            <field name="name">-vh6</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vh7" model="account.account.tag">
+            <field name="name">-vh7</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vh9" model="account.account.tag">
+            <field name="name">-vh9</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vj1" model="account.account.tag">
+            <field name="name">-vj1</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vj10" model="account.account.tag">
+            <field name="name">-vj10</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vj11" model="account.account.tag">
+            <field name="name">-vj11</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vj12" model="account.account.tag">
+            <field name="name">-vj12</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vj13" model="account.account.tag">
+            <field name="name">-vj13</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vj14" model="account.account.tag">
+            <field name="name">-vj14</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vj15" model="account.account.tag">
+            <field name="name">-vj15</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vj16" model="account.account.tag">
+            <field name="name">-vj16</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vj17" model="account.account.tag">
+            <field name="name">-vj17</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vj18" model="account.account.tag">
+            <field name="name">-vj18</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vj2" model="account.account.tag">
+            <field name="name">-vj2</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vj3" model="account.account.tag">
+            <field name="name">-vj3</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vj4" model="account.account.tag">
+            <field name="name">-vj4</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vj5" model="account.account.tag">
+            <field name="name">-vj5</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vj6" model="account.account.tag">
+            <field name="name">-vj6</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vj7" model="account.account.tag">
+            <field name="name">-vj7</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vj8" model="account.account.tag">
+            <field name="name">-vj8</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vj9" model="account.account.tag">
+            <field name="name">-vj9</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vl10" model="account.account.tag">
+            <field name="name">-vl10</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vl11" model="account.account.tag">
+            <field name="name">-vl11</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vl12" model="account.account.tag">
+            <field name="name">-vl12</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vl20" model="account.account.tag">
+            <field name="name">-vl20</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vl21" model="account.account.tag">
+            <field name="name">-vl21</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vl22" model="account.account.tag">
+            <field name="name">-vl22</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vl23" model="account.account.tag">
+            <field name="name">-vl23</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vl24" model="account.account.tag">
+            <field name="name">-vl24</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vl26" model="account.account.tag">
+            <field name="name">-vl26</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vl27" model="account.account.tag">
+            <field name="name">-vl27</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vl28" model="account.account.tag">
+            <field name="name">-vl28</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vl29" model="account.account.tag">
+            <field name="name">-vl29</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vl30_i" model="account.account.tag">
+            <field name="name">-vl30_i</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vl30_ii" model="account.account.tag">
+            <field name="name">-vl30_ii</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vl30_iii" model="account.account.tag">
+            <field name="name">-vl30_iii</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vl30_iv" model="account.account.tag">
+            <field name="name">-vl30_iv</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vl31" model="account.account.tag">
+            <field name="name">-vl31</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vl34" model="account.account.tag">
+            <field name="name">-vl34</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vl35" model="account.account.tag">
+            <field name="name">-vl35</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vl36" model="account.account.tag">
+            <field name="name">-vl36</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vl37" model="account.account.tag">
+            <field name="name">-vl37</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vl40" model="account.account.tag">
+            <field name="name">-vl40</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vl8" model="account.account.tag">
+            <field name="name">-vl8</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vl9" model="account.account.tag">
+            <field name="name">-vl9</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vp10" model="account.account.tag">
+            <field name="name">-vp10</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vp11" model="account.account.tag">
+            <field name="name">-vp11</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vp12" model="account.account.tag">
+            <field name="name">-vp12</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vp13" model="account.account.tag">
+            <field name="name">-vp13</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vp7" model="account.account.tag">
+            <field name="name">-vp7</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vp8" model="account.account.tag">
+            <field name="name">-vp8</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+        <record id="tax_tag__vp9" model="account.account.tag">
+            <field name="name">-vp9</field>
+            <field name="applicability">taxes</field>
+            <field name="country_id" ref="base.it"/>
+        </record>
+    </data>
+</odoo>
